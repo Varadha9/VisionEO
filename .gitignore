@@ -1,0 +1,29 @@
+# Models (too large for git)
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# Environment
+configs/.env
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Data (download separately)
+data/raw/
+data/processed/
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
+
+# HuggingFace cache
+.cache/
